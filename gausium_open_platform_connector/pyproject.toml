@@ -37,7 +37,7 @@ Issues = "https://github.com/inorbit-ai/inorbit-robot-connectors/issues"
 [project.optional-dependencies]
 dev = [
     "coverage~=7.11",
-    "pytest~=8.4",
+    "pytest>=8.4,<10.0",
     "pytest-asyncio~=1.2",
     "pytest-httpx~=0.35",
     "tox~=4.32",
